@@ -1,0 +1,3 @@
+- insert:
+    - id: global-prompt
+      name: '@local/dsh-global-prompt'
