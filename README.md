@@ -1,6 +1,16 @@
 # 全局提示词 · DSH Global Prompt
 
+[English](README.en.md) · v1.0.0 · DeepSeek Harness 0.4
+
 适用于 DeepSeek Harness 0.4 桌面端，在设置里集中维护跨工作区、跨会话使用的补充指令。
+
+## 从 GitHub 安装
+
+1. 在 DSH 桌面端依次打开「插件 → 添加插件 → 安装第三方插件」。
+2. 在「包名或地址」中粘贴 `https://github.com/linanbuan/dsh-global-prompt`。
+3. 点击「安装」并按提示重启 DSH，打开「设置 → 全局提示词」。
+
+已安装本地版 `@local/dsh-global-prompt` 的用户无需重复安装。
 
 ## 使用
 
@@ -16,7 +26,7 @@
 
 文件保存在 DSH 用户数据目录的 `storages/dsh-global-prompt.json`，默认位于 `~/.dsh` 下，支持 `DSH_HOME`。内容以明文保存在本机，并随会话发送给选用的模型服务。请勿填入密钥、密码或其他敏感信息。修改或关停不会擦除历史会话里的旧内容。
 
-## 安装与验证
+## 本地开发与验证
 
 以本地 DSH bundle 的方式安装 `@local/dsh-global-prompt`，首次安装后重启桌面端。无需 npm 运行时依赖。卸载插件时保留已保存的提示词。
 
