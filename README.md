@@ -1,8 +1,8 @@
 # 全局提示词 · DSH Global Prompt
 
-[English](README.en.md) · v1.0.0 · DeepSeek Harness 0.4
+[English](README.en.md) · v1.0.1 · DeepSeek Harness 0.4.0-rc.1
 
-适用于 DeepSeek Harness 0.4 桌面端，在设置里集中维护跨工作区、跨会话使用的补充指令。
+适用于 DeepSeek Harness 0.4 桌面端，在设置里集中维护跨工作区、跨会话使用的补充指令。设置栏的对话气泡图标由 `settings.section.icon` 注册。
 
 ## 从 GitHub 安装
 

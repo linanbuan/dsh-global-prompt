@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-global-prompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "全局提示词 · Global prompt — 在 DSH 设置中编辑跨会话的补充指令，保存后自动应用，支持暂停和恢复。",

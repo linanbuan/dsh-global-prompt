@@ -139,6 +139,17 @@ window.__ModuleLoader__.load({
         h('footer', null, h('p', null, ui.help), h('p', null, ui.privacy)))
     }
 
+    function PromptIcon({ size = 18 }) {
+      return h('svg', {
+        width: size, height: size, viewBox: '0 0 24 24', fill: 'none',
+        stroke: 'currentColor', strokeWidth: 1.85, strokeLinecap: 'round', strokeLinejoin: 'round',
+        'aria-hidden': true, focusable: false,
+      },
+        h('path', { d: 'M6 3.5h12a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-7l-5.5 3v-3.1A3 3 0 0 1 3 15V6.5a3 3 0 0 1 3-3Z' }),
+        h('path', { d: 'm7.5 8 3 2.75-3 2.75M13 13.5h3.5' }),
+      )
+    }
+
     function label() { return labels().title }
     function apply(ctx) {
       ctx.effect(() => {
@@ -150,6 +161,8 @@ window.__ModuleLoader__.load({
       }, 'global-prompt: styles')
       ctx.slots.inject('settings.section', () =>
         ctx.slots.register({ name: 'settings.section', id: 'global-prompt', order: 24, label }, Panel))
+      ctx.slots.inject('settings.section.icon', () =>
+        ctx.slots.register({ name: 'settings.section.icon', id: 'global-prompt' }, PromptIcon))
     }
 
     return { apply, inject: ['slots'] }

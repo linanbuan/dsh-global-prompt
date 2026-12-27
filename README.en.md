@@ -1,8 +1,8 @@
 # DSH Global Prompt
 
-[简体中文](README.md) · v1.0.0 · DeepSeek Harness 0.4
+[简体中文](README.md) · v1.0.1 · DeepSeek Harness 0.4.0-rc.1
 
-Edit shared instructions for conversations across workspaces in the DSH desktop app. Disable them temporarily without deleting the saved text.
+Edit shared instructions for conversations across workspaces in the DSH desktop app. Disable them temporarily without deleting the saved text. The settings rail uses a speech bubble registered through `settings.section.icon`.
 
 ## Install from GitHub
 
